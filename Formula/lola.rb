@@ -1,29 +1,29 @@
 class Lola < Formula
   desc "Agent harness where everything is a plugin"
   homepage "https://github.com/usually-broken/Lola"
-  version "0.3.3"
+  version "0.3.4"
 
   on_macos do
     on_arm do
-      url "https://github.com/usually-broken/Lola/releases/download/v0.3.3/lola_v0.3.3_darwin_arm64.tar.gz"
-      sha256 "95c786416edba92f247889b8ed7e5fae3275599e2b24d5eab743ae1e61b8af9d"
+      url "https://github.com/usually-broken/Lola/releases/download/v0.3.4/lola_v0.3.4_darwin_arm64.tar.gz"
+      sha256 "5822c914b6889056be0f485c073efa925d119e41b97c2249b24df9364053175d"
     end
 
     on_intel do
-      url "https://github.com/usually-broken/Lola/releases/download/v0.3.3/lola_v0.3.3_darwin_amd64.tar.gz"
-      sha256 "d07aa77ff8235077fa0e891ceec2a4b466a189ae61d073553506e00fe9a4b9ea"
+      url "https://github.com/usually-broken/Lola/releases/download/v0.3.4/lola_v0.3.4_darwin_amd64.tar.gz"
+      sha256 "7df68ecbfaa302a70bfdbc2e846971c1b2e1158c0e95a794fb340f22f5f511a3"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/usually-broken/Lola/releases/download/v0.3.3/lola_v0.3.3_linux_arm64.tar.gz"
-      sha256 "00a87fa263b09fedc44ec58ab4b26da092f43183195fab9d2f4b31435e745814"
+      url "https://github.com/usually-broken/Lola/releases/download/v0.3.4/lola_v0.3.4_linux_arm64.tar.gz"
+      sha256 "eea1b79540dc8377c03fa3d0602765b0f1217aa27fd0380bd1ecebbb742dfb7c"
     end
 
     on_intel do
-      url "https://github.com/usually-broken/Lola/releases/download/v0.3.3/lola_v0.3.3_linux_amd64.tar.gz"
-      sha256 "702feb4379620eac73e84fdf5b30881963e22c790942a1ca114fdb0356057623"
+      url "https://github.com/usually-broken/Lola/releases/download/v0.3.4/lola_v0.3.4_linux_amd64.tar.gz"
+      sha256 "89f862ed6124cfd350db7b3ba897d1f6becf8914ab9346b3589331dd9c959f07"
     end
   end
 
